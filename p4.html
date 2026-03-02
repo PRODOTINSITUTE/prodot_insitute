@@ -1,0 +1,109 @@
+Bilkul! Maine WhatsApp Direct Link bhi add kar diya hai. Ab agar koi student mobile se website dekhega, toh woh ek click par aapko WhatsApp message bhej payega. Isse admission ke enquiries badh jayengi.
+
+Aap niche diye gaye code ko copy karke save kar lijiye:
+
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prodot Institute | ADCA & Web Designing</title>
+    <style>
+        :root { --primary: #003366; --accent: #ffcc00; --whatsapp: #25D366; --text: #333; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.6; margin: 0; color: var(--text); background: #f9f9f9; }
+        
+        /* Sticky Header for Contact */
+        .top-nav { background: var(--primary); color: white; padding: 10px; text-align: center; position: sticky; top: 0; z-index: 1000; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        .top-nav a { color: var(--accent); text-decoration: none; font-weight: bold; }
+
+        header { background: white; padding: 30px 20px; text-align: center; border-bottom: 4px solid var(--primary); }
+        .iso-box { font-size: 0.8rem; background: #eee; padding: 5px 15px; border-radius: 20px; display: inline-block; margin-bottom: 10px; font-weight: bold; }
+
+        .container { max-width: 1100px; margin: auto; padding: 20px; }
+        
+        /* Course Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: white; border-radius: 12px; padding: 25px; box-shadow: 0 5px 15px rgba(0,0,0,0.08); border-top: 4px solid var(--primary); }
+        .card h3 { margin-top: 0; color: var(--primary); border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        
+        /* Buttons */
+        .btn-wa { background: var(--whatsapp); color: white; padding: 12px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; margin-top: 10px; width: 100%; text-align: center; box-sizing: border-box; }
+        .btn-call { background: var(--primary); color: white; padding: 12px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; margin-top: 10px; width: 100%; text-align: center; box-sizing: border-box; }
+        
+        .form-input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+        
+        footer { background: #111; color: white; text-align: center; padding: 40px 20px; margin-top: 50px; }
+        .highlight-box { background: #fff3cd; border: 1px solid #ffeeba; padding: 20px; border-radius: 10px; text-align: center; margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+
+<div class="top-nav">
+    <span>📞 Call: <a href="tel:9056832517">9056832517</a></span>
+    <span>💬 WhatsApp: <a href="https://wa.me/919056832517?text=Hi, I want to know about ADCA course" target="_blank">Chat Now</a></span>
+</div>
+
+<header>
+    <div class="iso-box">ISO 9001-2015 CERTIFIED | GOVT. REGISTERED (MSME)</div>
+    <h1 style="font-size: 2.5rem; margin: 10px 0; color: var(--primary);">PRODOT INSTITUTE</h1>
+    <p style="font-size: 1.2rem; color: #666;">Advance Diploma in Computer Applications (ADCA)</p>
+</header>
+
+<div class="container">
+    <div class="highlight-box">
+        <h2 style="color: #856404; margin-top: 0;">✈️ Abroad Study Gap?</h2>
+        <p>Join our **15 Months Diploma** to cover your study gap with a Government Registered Certificate. Admission Fee: ₹2250 | Monthly: ₹1500</p>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Computer Basics</h3>
+            <p>Windows 7, Paint, Wordpad, MS Word, Excel, PowerPoint, Typing (Hindi/English), Pen Drive Data Transfer.</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Designing</h3>
+            <p>HTML, DHTML, JavaScript, CSS, 30+ Programs, 4 Projects (Mini Websites).</p>
+        </div>
+
+        <div class="card">
+            <h3>Accounting (Tally)</h3>
+            <p>Tally ERP 9.0, GST + VAT, Ledger Creation, Inventory Management, Balance Sheet, Projects.</p>
+        </div>
+
+        <div class="card">
+            <h3>Graphic Design</h3>
+            <p>CorelDraw (Logos, Visiting Cards, ID Cards), Photoshop (Photo Editing, Wedding Albums, Flex Design).</p>
+        </div>
+
+        <div class="card">
+            <h3>Hardware & Internet</h3>
+            <p>OS Installation, Driver Setup, Wi-Fi Connect, Online Forms (Aadhaar, PAN, Voter ID, Govt Jobs).</p>
+        </div>
+
+        <div class="card" style="border-top: 4px solid var(--whatsapp);">
+            <h3>Quick Admission</h3>
+            <form>
+                <input type="text" placeholder="Student Name" class="form-input" required>
+                <input type="tel" placeholder="Phone Number" class="form-input" required>
+                <select class="form-input">
+                    <option>ADCA Diploma</option>
+                    <option>Web Designing</option>
+                    <option>Accounting/Tally</option>
+                </select>
+                <a href="https://wa.me/919056832517?text=Hi, I want to take admission" class="btn-wa">Send on WhatsApp</a>
+                <a href="tel:9056832517" class="btn-call">Direct Call</a>
+            </form>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p><strong>PRODOT INSTITUTE</strong><br>
+    Registered under Ministry of Micro, Small & Medium Enterprises, Govt. of India<br>
+    Phone: 9056832517 | Website: <a href="http://www.prodotinstitute.com" style="color:var(--accent);">www.prodotinstitute.com</a></p>
+</footer>
+
+</body>
+</html>
